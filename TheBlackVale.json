@@ -1,6 +1,6 @@
 {
 	"Name": "The Black Vale - Main Seasons",
-	"Version": 1793173634,
+	"Version": 1796258838,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -72,6 +72,7 @@
 				"99",
 				"100",
 				"103",
+				"325",
 				"275",
 				"110",
 				"263",
@@ -112,6 +113,7 @@
 				"276",
 				"165",
 				"244",
+				"321",
 				"166",
 				"167",
 				"168",
@@ -135,7 +137,9 @@
 				"188",
 				"190",
 				"192",
+				"322",
 				"256",
+				"323",
 				"195",
 				"196",
 				"200",
@@ -309,6 +313,7 @@
 			"SurvivorIndvPerkBans": [
 				"6",
 				"258",
+				"324",
 				"11",
 				"21",
 				"246",
@@ -333,6 +338,7 @@
 				"113",
 				"253",
 				"121",
+				"326",
 				"124",
 				"127",
 				"36"
@@ -364,6 +370,7 @@
 				"1",
 				"6",
 				"258",
+				"324",
 				"9",
 				"11",
 				"21",
@@ -396,10 +403,13 @@
 				"113",
 				"253",
 				"121",
+				"326",
 				"127",
 				"36"
 			],
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"219"
+			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
 		},
@@ -410,6 +420,7 @@
 				"6",
 				"8",
 				"258",
+				"324",
 				"9",
 				"11",
 				"21",
@@ -449,11 +460,14 @@
 				"113",
 				"253",
 				"121",
+				"326",
 				"127",
 				"314",
 				"36"
 			],
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"219"
+			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
 		}
@@ -1215,6 +1229,7 @@
 				"76",
 				"296",
 				"92",
+				"326",
 				"124"
 			],
 			"SurvivorComboPerkBans": [],
@@ -1299,6 +1314,7 @@
 				"82",
 				"296",
 				"92",
+				"326",
 				"124"
 			],
 			"SurvivorComboPerkBans": [],
@@ -1678,6 +1694,7 @@
 			},
 			"SurvivorOfferings": [
 				0,
+				1,
 				2,
 				5
 			],
@@ -2322,6 +2339,7 @@
 				"76",
 				"296",
 				"92",
+				"326",
 				"124"
 			],
 			"SurvivorComboPerkBans": [],
@@ -3306,6 +3324,57 @@
 			"Name": "The Judgment",
 			"KillerNotes": "",
 			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
